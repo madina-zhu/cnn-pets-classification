@@ -1,0 +1,8 @@
+{
+  "best_model": "vgg16",
+  "test_accuracy": 88.56562922868741,
+  "binary_accuracy": 100.0,
+  "top3_accuracy": 98.44384303112314,
+  "top5_accuracy": 99.72936400541272,
+  "num_classes": 37
+}

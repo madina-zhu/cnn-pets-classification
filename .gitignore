@@ -1,0 +1,76 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model weights (большие файлы)
+*.pth
+*.pt
+*.bin
+*.h5
+*.onnx
+
+# Dataset files
+*.tar.gz
+*.zip
+*.7z
+
+# Dataset directories
+annotations/
+images/
+petfaces/
+generated_pets/
+
+# Logs and outputs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+*.dylib
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+# Исключаем окружения и репозитории
+vqgan_env/
+vqgan_repo/
+taming-transformers/
+generate_14.py
+generate_dogs.py
